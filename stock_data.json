@@ -1,7 +1,7 @@
 {
-  "timestamp": "2026-12-01T01:32:35.379Z",
+  "timestamp": "2026-12-01T15:04:33.506Z",
   "almacen": "VES",
-  "count": 1716,
+  "count": 1712,
   "data": [
     {
       "sku": "011019",
@@ -1345,11 +1345,11 @@
     },
     {
       "sku": "03382",
-      "disponible": 12434
+      "disponible": 11934
     },
     {
       "sku": "03383",
-      "disponible": 18777
+      "disponible": 18277
     },
     {
       "sku": "03384",
@@ -1357,7 +1357,7 @@
     },
     {
       "sku": "03385",
-      "disponible": 13508
+      "disponible": 13008
     },
     {
       "sku": "03386",
@@ -1429,7 +1429,7 @@
     },
     {
       "sku": "03469",
-      "disponible": 5590
+      "disponible": 5340
     },
     {
       "sku": "03470",
@@ -1441,11 +1441,11 @@
     },
     {
       "sku": "03472",
-      "disponible": 13495
+      "disponible": 13245
     },
     {
       "sku": "03473",
-      "disponible": 1375
+      "disponible": 875
     },
     {
       "sku": "03474",
@@ -2389,7 +2389,7 @@
     },
     {
       "sku": "203525",
-      "disponible": 88
+      "disponible": 118
     },
     {
       "sku": "203544",
@@ -2446,10 +2446,6 @@
     {
       "sku": "203893",
       "disponible": 203
-    },
-    {
-      "sku": "203896",
-      "disponible": 0
     },
     {
       "sku": "203927",
@@ -2540,6 +2536,10 @@
       "disponible": 5
     },
     {
+      "sku": "204234",
+      "disponible": 7
+    },
+    {
       "sku": "20426",
       "disponible": 1495
     },
@@ -2550,10 +2550,6 @@
     {
       "sku": "204341",
       "disponible": 502
-    },
-    {
-      "sku": "204342",
-      "disponible": 0
     },
     {
       "sku": "204352",
@@ -2648,10 +2644,6 @@
       "disponible": 184
     },
     {
-      "sku": "204504",
-      "disponible": 0
-    },
-    {
       "sku": "204515",
       "disponible": 6
     },
@@ -2729,7 +2721,7 @@
     },
     {
       "sku": "204649",
-      "disponible": 40
+      "disponible": 60
     },
     {
       "sku": "204652",
@@ -2742,14 +2734,6 @@
     {
       "sku": "204655",
       "disponible": 600
-    },
-    {
-      "sku": "204658",
-      "disponible": 0
-    },
-    {
-      "sku": "204659",
-      "disponible": 0
     },
     {
       "sku": "204662",
@@ -3102,6 +3086,18 @@
     {
       "sku": "212243",
       "disponible": 336
+    },
+    {
+      "sku": "212272",
+      "disponible": 300
+    },
+    {
+      "sku": "212273",
+      "disponible": 1296
+    },
+    {
+      "sku": "212274",
+      "disponible": 2016
     },
     {
       "sku": "21334",
@@ -3613,7 +3609,7 @@
     },
     {
       "sku": "75026",
-      "disponible": 27593
+      "disponible": 27093
     },
     {
       "sku": "75027",
@@ -4237,7 +4233,7 @@
     },
     {
       "sku": "76287",
-      "disponible": 184177
+      "disponible": 183889
     },
     {
       "sku": "76292",
@@ -5177,7 +5173,7 @@
     },
     {
       "sku": "78487",
-      "disponible": 3487
+      "disponible": 3391
     },
     {
       "sku": "78489",
@@ -5441,7 +5437,7 @@
     },
     {
       "sku": "79092",
-      "disponible": 5477
+      "disponible": 5357
     },
     {
       "sku": "79093",
@@ -5529,7 +5525,7 @@
     },
     {
       "sku": "79125",
-      "disponible": 5947
+      "disponible": 5827
     },
     {
       "sku": "79127",
@@ -5601,11 +5597,11 @@
     },
     {
       "sku": "79146",
-      "disponible": 26569
+      "disponible": 26425
     },
     {
       "sku": "79147",
-      "disponible": 24689
+      "disponible": 24545
     },
     {
       "sku": "79148",
@@ -6172,10 +6168,6 @@
       "disponible": 181
     },
     {
-      "sku": "85175",
-      "disponible": 0
-    },
-    {
       "sku": "85179",
       "disponible": 183
     },
@@ -6210,10 +6202,6 @@
     {
       "sku": "85196",
       "disponible": 1
-    },
-    {
-      "sku": "85197",
-      "disponible": 0
     },
     {
       "sku": "85206",
@@ -6278,10 +6266,6 @@
     {
       "sku": "85226",
       "disponible": 23
-    },
-    {
-      "sku": "85229",
-      "disponible": 0
     },
     {
       "sku": "85230",
