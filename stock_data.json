@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-19T16:47:34.509Z",
+  "timestamp": "2026-12-19T20:08:00.096Z",
   "almacen": "VES",
   "count": 1706,
   "data": [
@@ -1065,7 +1065,7 @@
     },
     {
       "sku": "02217",
-      "disponible": 140166
+      "disponible": 140142
     },
     {
       "sku": "02218",
@@ -1633,7 +1633,7 @@
     },
     {
       "sku": "06181",
-      "disponible": 271
+      "disponible": 265
     },
     {
       "sku": "06191",
@@ -4333,7 +4333,7 @@
     },
     {
       "sku": "77138",
-      "disponible": 65559
+      "disponible": 65535
     },
     {
       "sku": "77142",
@@ -4549,11 +4549,11 @@
     },
     {
       "sku": "78029",
-      "disponible": 56
+      "disponible": 0
     },
     {
       "sku": "78030",
-      "disponible": 6
+      "disponible": 0
     },
     {
       "sku": "78040",
@@ -4641,7 +4641,7 @@
     },
     {
       "sku": "78116",
-      "disponible": 6450
+      "disponible": 6350
     },
     {
       "sku": "78117",
@@ -4997,7 +4997,7 @@
     },
     {
       "sku": "78455",
-      "disponible": 8148
+      "disponible": 8142
     },
     {
       "sku": "78456",
@@ -6289,7 +6289,7 @@
     },
     {
       "sku": "85288",
-      "disponible": 11809
+      "disponible": 11806
     },
     {
       "sku": "85291",
