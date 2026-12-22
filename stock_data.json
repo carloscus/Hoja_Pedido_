@@ -1,7 +1,7 @@
 {
-  "timestamp": "2026-12-21T20:56:25.194Z",
+  "timestamp": "2026-12-22T02:36:52.834Z",
   "almacen": "VES",
-  "count": 1730,
+  "count": 1732,
   "data": [
     {
       "sku": "011019",
@@ -33,7 +33,7 @@
     },
     {
       "sku": "011383",
-      "disponible": 177
+      "disponible": 175
     },
     {
       "sku": "011500",
@@ -65,7 +65,7 @@
     },
     {
       "sku": "011883",
-      "disponible": 10681
+      "disponible": 10585
     },
     {
       "sku": "011945",
@@ -189,7 +189,7 @@
     },
     {
       "sku": "014323",
-      "disponible": 16073
+      "disponible": 15779
     },
     {
       "sku": "014326",
@@ -237,11 +237,11 @@
     },
     {
       "sku": "014480",
-      "disponible": 4129
+      "disponible": 4009
     },
     {
       "sku": "014542",
-      "disponible": 9
+      "disponible": 2658
     },
     {
       "sku": "014547",
@@ -697,7 +697,7 @@
     },
     {
       "sku": "016724",
-      "disponible": 12000
+      "disponible": 11160
     },
     {
       "sku": "016725",
@@ -973,7 +973,7 @@
     },
     {
       "sku": "02176",
-      "disponible": 19938
+      "disponible": 19578
     },
     {
       "sku": "02182",
@@ -1049,7 +1049,7 @@
     },
     {
       "sku": "02213",
-      "disponible": 46432
+      "disponible": 46307
     },
     {
       "sku": "02214",
@@ -1061,7 +1061,7 @@
     },
     {
       "sku": "02216",
-      "disponible": 347821
+      "disponible": 347571
     },
     {
       "sku": "02217",
@@ -1125,7 +1125,7 @@
     },
     {
       "sku": "03087",
-      "disponible": 100
+      "disponible": 0
     },
     {
       "sku": "03087D",
@@ -1141,7 +1141,7 @@
     },
     {
       "sku": "03091",
-      "disponible": 400
+      "disponible": 300
     },
     {
       "sku": "03091D",
@@ -1201,7 +1201,7 @@
     },
     {
       "sku": "03114",
-      "disponible": 65
+      "disponible": 0
     },
     {
       "sku": "03117",
@@ -1209,7 +1209,7 @@
     },
     {
       "sku": "03153",
-      "disponible": 0
+      "disponible": 44
     },
     {
       "sku": "03154",
@@ -1225,11 +1225,11 @@
     },
     {
       "sku": "03157",
-      "disponible": 0
+      "disponible": 1252
     },
     {
       "sku": "03179",
-      "disponible": 500
+      "disponible": 300
     },
     {
       "sku": "03179D",
@@ -1269,11 +1269,11 @@
     },
     {
       "sku": "03283",
-      "disponible": 49672
+      "disponible": 49572
     },
     {
       "sku": "03284",
-      "disponible": 40893
+      "disponible": 40793
     },
     {
       "sku": "03290",
@@ -1361,7 +1361,7 @@
     },
     {
       "sku": "03439",
-      "disponible": 8769
+      "disponible": 8519
     },
     {
       "sku": "03446",
@@ -1401,11 +1401,11 @@
     },
     {
       "sku": "03467",
-      "disponible": 3829
+      "disponible": 3729
     },
     {
       "sku": "03468",
-      "disponible": 0
+      "disponible": 44
     },
     {
       "sku": "03469",
@@ -1425,7 +1425,7 @@
     },
     {
       "sku": "03473",
-      "disponible": 0
+      "disponible": 100
     },
     {
       "sku": "03474",
@@ -1473,11 +1473,11 @@
     },
     {
       "sku": "04056",
-      "disponible": 79
+      "disponible": 51
     },
     {
       "sku": "04057",
-      "disponible": 50
+      "disponible": 26
     },
     {
       "sku": "04060",
@@ -1657,7 +1657,7 @@
     },
     {
       "sku": "07035",
-      "disponible": 14
+      "disponible": 0
     },
     {
       "sku": "07036",
@@ -1705,7 +1705,7 @@
     },
     {
       "sku": "09009",
-      "disponible": 19296
+      "disponible": 19224
     },
     {
       "sku": "09010",
@@ -1713,7 +1713,7 @@
     },
     {
       "sku": "09011",
-      "disponible": 45151
+      "disponible": 45079
     },
     {
       "sku": "11009",
@@ -1841,7 +1841,7 @@
     },
     {
       "sku": "11051",
-      "disponible": 74371
+      "disponible": 73871
     },
     {
       "sku": "14001",
@@ -1873,11 +1873,11 @@
     },
     {
       "sku": "14161",
-      "disponible": 49
+      "disponible": 63
     },
     {
       "sku": "14162",
-      "disponible": 55
+      "disponible": 70
     },
     {
       "sku": "14184",
@@ -1905,7 +1905,7 @@
     },
     {
       "sku": "14192",
-      "disponible": 2023
+      "disponible": 1975
     },
     {
       "sku": "14194",
@@ -2277,11 +2277,11 @@
     },
     {
       "sku": "203070",
-      "disponible": 568
+      "disponible": 564
     },
     {
       "sku": "203073",
-      "disponible": 442
+      "disponible": 384
     },
     {
       "sku": "203074",
@@ -2377,7 +2377,7 @@
     },
     {
       "sku": "203512",
-      "disponible": 989
+      "disponible": 983
     },
     {
       "sku": "203513",
@@ -2493,7 +2493,7 @@
     },
     {
       "sku": "204106",
-      "disponible": 570
+      "disponible": 569
     },
     {
       "sku": "204166",
@@ -2584,6 +2584,10 @@
       "disponible": 0
     },
     {
+      "sku": "204407",
+      "disponible": 25
+    },
+    {
       "sku": "204408",
       "disponible": 7
     },
@@ -2665,7 +2669,7 @@
     },
     {
       "sku": "204545",
-      "disponible": 8
+      "disponible": 0
     },
     {
       "sku": "204547",
@@ -2742,6 +2746,10 @@
     {
       "sku": "20794",
       "disponible": 48
+    },
+    {
+      "sku": "20893",
+      "disponible": 605
     },
     {
       "sku": "20943",
@@ -2985,7 +2993,7 @@
     },
     {
       "sku": "212139",
-      "disponible": 1817
+      "disponible": 1785
     },
     {
       "sku": "212142",
@@ -3481,7 +3489,7 @@
     },
     {
       "sku": "72015",
-      "disponible": 352131
+      "disponible": 348665
     },
     {
       "sku": "72017",
@@ -3521,7 +3529,7 @@
     },
     {
       "sku": "72035",
-      "disponible": 519
+      "disponible": 135
     },
     {
       "sku": "72036",
@@ -3533,7 +3541,7 @@
     },
     {
       "sku": "72045",
-      "disponible": 26587
+      "disponible": 26371
     },
     {
       "sku": "72048",
@@ -3565,7 +3573,7 @@
     },
     {
       "sku": "75032",
-      "disponible": 2532
+      "disponible": 2032
     },
     {
       "sku": "75033",
@@ -3717,7 +3725,7 @@
     },
     {
       "sku": "76128",
-      "disponible": 0
+      "disponible": 86
     },
     {
       "sku": "76129",
@@ -3905,7 +3913,7 @@
     },
     {
       "sku": "76207",
-      "disponible": 0
+      "disponible": 164
     },
     {
       "sku": "76208",
@@ -3921,15 +3929,15 @@
     },
     {
       "sku": "76211",
-      "disponible": 162700
+      "disponible": 159244
     },
     {
       "sku": "76212",
-      "disponible": 17219
+      "disponible": 16067
     },
     {
       "sku": "76213",
-      "disponible": 16947
+      "disponible": 15795
     },
     {
       "sku": "76214",
@@ -4129,7 +4137,7 @@
     },
     {
       "sku": "76265",
-      "disponible": 0
+      "disponible": 4
     },
     {
       "sku": "76266",
@@ -4209,7 +4217,7 @@
     },
     {
       "sku": "77030",
-      "disponible": 0
+      "disponible": 400
     },
     {
       "sku": "77031",
@@ -4301,15 +4309,15 @@
     },
     {
       "sku": "77130",
-      "disponible": 128816
+      "disponible": 128384
     },
     {
       "sku": "77131",
-      "disponible": 20937
+      "disponible": 20865
     },
     {
       "sku": "77132",
-      "disponible": 1812
+      "disponible": 1776
     },
     {
       "sku": "77133",
@@ -4325,7 +4333,7 @@
     },
     {
       "sku": "77136",
-      "disponible": 0
+      "disponible": 229
     },
     {
       "sku": "77137",
@@ -4337,7 +4345,7 @@
     },
     {
       "sku": "77142",
-      "disponible": 6468
+      "disponible": 5848
     },
     {
       "sku": "77145",
@@ -4353,7 +4361,7 @@
     },
     {
       "sku": "77148",
-      "disponible": 10169
+      "disponible": 10019
     },
     {
       "sku": "77149",
@@ -4461,7 +4469,7 @@
     },
     {
       "sku": "77249",
-      "disponible": 52438
+      "disponible": 52390
     },
     {
       "sku": "77250",
@@ -4489,7 +4497,7 @@
     },
     {
       "sku": "77256",
-      "disponible": 0
+      "disponible": 61
     },
     {
       "sku": "77257",
@@ -4513,11 +4521,11 @@
     },
     {
       "sku": "77262",
-      "disponible": 7754
+      "disponible": 7682
     },
     {
       "sku": "77263",
-      "disponible": 6095
+      "disponible": 6083
     },
     {
       "sku": "77264",
@@ -4553,7 +4561,7 @@
     },
     {
       "sku": "78044",
-      "disponible": 1265
+      "disponible": 1433
     },
     {
       "sku": "78045",
@@ -4585,7 +4593,7 @@
     },
     {
       "sku": "78063",
-      "disponible": 5373
+      "disponible": 5073
     },
     {
       "sku": "78088",
@@ -4605,7 +4613,7 @@
     },
     {
       "sku": "78098",
-      "disponible": 21830
+      "disponible": 21530
     },
     {
       "sku": "78108",
@@ -4701,7 +4709,7 @@
     },
     {
       "sku": "78206",
-      "disponible": 9295
+      "disponible": 9267
     },
     {
       "sku": "78207",
@@ -4817,7 +4825,7 @@
     },
     {
       "sku": "78310",
-      "disponible": 54
+      "disponible": 0
     },
     {
       "sku": "78311",
@@ -4825,7 +4833,7 @@
     },
     {
       "sku": "78312",
-      "disponible": 0
+      "disponible": 82
     },
     {
       "sku": "78312D",
@@ -4869,7 +4877,7 @@
     },
     {
       "sku": "78334",
-      "disponible": 2409
+      "disponible": 2109
     },
     {
       "sku": "78336",
@@ -4881,7 +4889,7 @@
     },
     {
       "sku": "78339",
-      "disponible": 81742
+      "disponible": 81622
     },
     {
       "sku": "78340",
@@ -4933,7 +4941,7 @@
     },
     {
       "sku": "78432",
-      "disponible": 58
+      "disponible": 34
     },
     {
       "sku": "78434",
@@ -4993,7 +5001,7 @@
     },
     {
       "sku": "78456",
-      "disponible": 407116
+      "disponible": 406616
     },
     {
       "sku": "78457",
@@ -5001,7 +5009,7 @@
     },
     {
       "sku": "78458",
-      "disponible": 77758
+      "disponible": 76558
     },
     {
       "sku": "78459",
@@ -5097,7 +5105,7 @@
     },
     {
       "sku": "78485",
-      "disponible": 357
+      "disponible": 333
     },
     {
       "sku": "78486",
@@ -5105,11 +5113,11 @@
     },
     {
       "sku": "78487",
-      "disponible": 2249
+      "disponible": 2225
     },
     {
       "sku": "78489",
-      "disponible": 22493
+      "disponible": 22373
     },
     {
       "sku": "78492",
@@ -5201,19 +5209,19 @@
     },
     {
       "sku": "78536",
-      "disponible": 13114
+      "disponible": 9914
     },
     {
       "sku": "78537",
-      "disponible": 696
+      "disponible": 96
     },
     {
       "sku": "78538",
-      "disponible": 14470
+      "disponible": 12070
     },
     {
       "sku": "78539",
-      "disponible": 12315
+      "disponible": 12215
     },
     {
       "sku": "78540",
@@ -5269,19 +5277,19 @@
     },
     {
       "sku": "79024",
-      "disponible": 23376
+      "disponible": 23232
     },
     {
       "sku": "79025",
-      "disponible": 26743
+      "disponible": 26599
     },
     {
       "sku": "79026",
-      "disponible": 33213
+      "disponible": 33069
     },
     {
       "sku": "79042",
-      "disponible": 50490
+      "disponible": 50370
     },
     {
       "sku": "79043",
@@ -5289,11 +5297,11 @@
     },
     {
       "sku": "79044",
-      "disponible": 30983
+      "disponible": 30839
     },
     {
       "sku": "79047",
-      "disponible": 38316
+      "disponible": 38160
     },
     {
       "sku": "79050",
@@ -5305,7 +5313,7 @@
     },
     {
       "sku": "79060",
-      "disponible": 28301
+      "disponible": 28157
     },
     {
       "sku": "79061",
@@ -5321,15 +5329,15 @@
     },
     {
       "sku": "79064",
-      "disponible": 565
+      "disponible": 529
     },
     {
       "sku": "79065",
-      "disponible": 9015
+      "disponible": 8979
     },
     {
       "sku": "79066",
-      "disponible": 3214
+      "disponible": 3178
     },
     {
       "sku": "79076",
@@ -5341,15 +5349,15 @@
     },
     {
       "sku": "79080",
-      "disponible": 5639
+      "disponible": 5603
     },
     {
       "sku": "79081",
-      "disponible": 1782
+      "disponible": 1746
     },
     {
       "sku": "79084",
-      "disponible": 0
+      "disponible": 56
     },
     {
       "sku": "79085",
@@ -5357,11 +5365,11 @@
     },
     {
       "sku": "79086",
-      "disponible": 4494
+      "disponible": 4458
     },
     {
       "sku": "79087",
-      "disponible": 6014
+      "disponible": 5870
     },
     {
       "sku": "79088",
@@ -5373,11 +5381,11 @@
     },
     {
       "sku": "79092",
-      "disponible": 4385
+      "disponible": 4325
     },
     {
       "sku": "79093",
-      "disponible": 1259
+      "disponible": 1115
     },
     {
       "sku": "79094",
@@ -5385,7 +5393,7 @@
     },
     {
       "sku": "79095",
-      "disponible": 0
+      "disponible": 220
     },
     {
       "sku": "79101",
@@ -5437,7 +5445,7 @@
     },
     {
       "sku": "79116",
-      "disponible": 18783
+      "disponible": 18639
     },
     {
       "sku": "79117",
@@ -5461,11 +5469,11 @@
     },
     {
       "sku": "79125",
-      "disponible": 5697
+      "disponible": 5637
     },
     {
       "sku": "79126",
-      "disponible": 76344
+      "disponible": 74595
     },
     {
       "sku": "79127",
@@ -5489,27 +5497,27 @@
     },
     {
       "sku": "79133",
-      "disponible": 3399
+      "disponible": 3255
     },
     {
       "sku": "79134",
-      "disponible": 10131
+      "disponible": 10095
     },
     {
       "sku": "79135",
-      "disponible": 1274
+      "disponible": 1238
     },
     {
       "sku": "79136",
-      "disponible": 4500
+      "disponible": 4464
     },
     {
       "sku": "79137",
-      "disponible": 2933
+      "disponible": 2893
     },
     {
       "sku": "79138",
-      "disponible": 31678
+      "disponible": 31638
     },
     {
       "sku": "79139",
@@ -5537,31 +5545,31 @@
     },
     {
       "sku": "79146",
-      "disponible": 26016
+      "disponible": 25872
     },
     {
       "sku": "79147",
-      "disponible": 23840
+      "disponible": 23696
     },
     {
       "sku": "79148",
-      "disponible": 39196
+      "disponible": 39052
     },
     {
       "sku": "79149",
-      "disponible": 31946
+      "disponible": 31802
     },
     {
       "sku": "79150",
-      "disponible": 38854
+      "disponible": 38710
     },
     {
       "sku": "79151",
-      "disponible": 36077
+      "disponible": 35933
     },
     {
       "sku": "79152",
-      "disponible": 37136
+      "disponible": 36992
     },
     {
       "sku": "79154",
@@ -5581,27 +5589,27 @@
     },
     {
       "sku": "79158",
-      "disponible": 0
+      "disponible": 7
     },
     {
       "sku": "79159",
-      "disponible": 1298
+      "disponible": 1274
     },
     {
       "sku": "79160",
-      "disponible": 938
+      "disponible": 914
     },
     {
       "sku": "79161",
-      "disponible": 1139
+      "disponible": 1115
     },
     {
       "sku": "79162",
-      "disponible": 1403
+      "disponible": 1379
     },
     {
       "sku": "79163",
-      "disponible": 1515
+      "disponible": 1491
     },
     {
       "sku": "79165",
@@ -6165,7 +6173,7 @@
     },
     {
       "sku": "85194",
-      "disponible": 10624
+      "disponible": 10618
     },
     {
       "sku": "85195",
@@ -6397,7 +6405,7 @@
     },
     {
       "sku": "85395",
-      "disponible": 3006
+      "disponible": 3001
     },
     {
       "sku": "85397",
@@ -6677,7 +6685,7 @@
     },
     {
       "sku": "85866",
-      "disponible": 264
+      "disponible": 222
     },
     {
       "sku": "85867",
